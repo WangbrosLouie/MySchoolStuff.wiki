@@ -4,14 +4,14 @@ Oh, before you read on, make sure to not cringe at the horrible names I came up 
 
 # Rhythmgunner
 ## In-Game Stats
-Health: 100 (for now)
-Speed: 16
-Jump: 50
---Attacks--
-LMB: Rhythm Shot
-Fires a high frequency chunk of his mixtape. Click again within a time frame and the rest of the mixtape chunks will be fired with the same tempo as the first and second shots. 15 damage per bullet.
-F: Wavemaker!
-Make 3 waves of sound below you that hurts all enemies around you. The first one is narrow but tall, the second one is medium, and the last one is wide but short.
+Health: 100 (for now)  
+Speed: 16  
+Jump: 50  
+--Attacks--  
+LMB: Rhythm Shot  
+Fires a high frequency chunk of his mixtape. Click again within a time frame and the rest of the mixtape chunks will be fired with the same tempo as the first and second shots. 15 damage per bullet.  
+F: Wavemaker!  
+Make 3 waves of sound below you that hurts all enemies around you. The first one is narrow but tall, the second one is medium, and the last one is wide but short.  
 
 ## Lore
 The first dingus I made for the game. Best friends with Speedshooter and Bassblaster. Very talented in music, and has had the same pair of STUDDY headphones since little.
