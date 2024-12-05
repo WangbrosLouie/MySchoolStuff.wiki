@@ -17,4 +17,22 @@ Make 3 waves of sound below you that hurts all enemies around you. The first one
 The first dingus I made for the game. Best friends with Speedshooter and Bassblaster. Very talented in music, and has had the same pair of STUDDY headphones since little.
 
 # Speedshooter
-heres some text
+## In-Game Stats
+Health: 100 (for now)
+Speed: 20
+Jump: 45
+Has a chargeup bar that charges when an enemy is hit that is divided into 3 parts.
+--Attacks--
+LMB: Electro Zap
+Fires a little zap from the broken charger. Slow full-auto. 5 damage per zap.
+RMB: Charged Zap
+Uses 1, 2, or all 3 parts of the chargeup bar (depending on how much it is filled) and fires a mid-range bolt that hurts and stuns enemies the more parts are used.
+Q: Electric Fence
+Fires a large short range zap from the broken charger. The zap chains off of enemies and stuns. 10 damage with 1 second stun.
+Shift: The Jo Suter Technique
+Utilizing a technique pioneered by the legendary Jolten Suterman, or Jo, a star at running from his pursuers, Speedshooter diverts all of his energy to his legs to run like wind to get out of (or into) a sticky situation. Doubles Speedshooter's speed, but drains his chargeup energy and disables the rest of his attacks until 1 second after he stops running.
+F: Supercharge (i think? i might have had smth different)
+Makes the chargeup bar full and undrainable for 15 seconds. Time decreases if Charged Zap is used. The Jo Suter Technique no longer has a 1 second delay for the rest of the attacks. Maybe passive healing too?
+
+## Lore
+Was probably originally going to have a mouth, but I was too lazy to draw it on. He was made by a company experimenting with prototype robot workers, but they invented a much cheaper robot and Speedshooter was promptly forgotten. Has no mouth due to the engineers forgetting to put one on him, but can communicate wirelessly.
